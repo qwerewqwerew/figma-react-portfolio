@@ -1,0 +1,400 @@
+@import "reset-css/reset.css";
+@import "./utility.css";
+@import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css");
+a {
+  text-decoration: none;
+}
+body {
+  font-family: "Pretendard Variable", Pretendard, Roboto, "Noto Sans KR", "Segoe UI", "Malgun Gothic", "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", sans-serif;
+}
+
+.container {
+  padding: 0 10vw;
+  margin: 0 auto;
+}
+
+/* ─── Nav ───────────────────────────────── */
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 99px;
+  padding: 0 24px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.nav-list {
+  display: flex;
+  gap: 8px;
+}
+
+.nav-item {
+  display: inline-block;
+  padding: 8px 16px;
+  border-radius: 100px;
+  font-size: 16px;
+  color: #1e1e1e;
+  transition: background-color 0.2s;
+}
+
+.nav-item:hover,
+.nav-item--active {
+  background-color: #f5f5f5;
+}
+
+/* ─── Hero ──────────────────────────────── */
+.hero {
+  height: 524px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 40px;
+  padding: 0 24px;
+}
+
+.hero-title {
+  font-size: 72px;
+  font-weight: 700;
+  color: #0c0c0d;
+  line-height: 1.2;
+}
+
+.hero-subtitle {
+  font-size: 32px;
+  color: #0c0c0d;
+  margin-top: 8px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 16px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 0 20px;
+  height: 40px;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.btn--light {
+  background-color: #e3e3e3;
+  color: #1e1e1e;
+}
+
+.btn--dark {
+  background-color: #2c2c2c;
+  color: #f5f5f5;
+}
+
+.btn:hover {
+  opacity: 0.8;
+}
+
+/* ─── 섹션 제목 ──────────────────────────── */
+.section-title {
+  margin-bottom: 48px;
+}
+
+.section-title__row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 8px;
+}
+
+.section-title__line {
+  width: 2px;
+  height: 36px;
+  background-color: #000;
+}
+
+.section-title__text {
+  font-size: 48px;
+  font-weight: 700;
+  color: #000;
+}
+
+.section-title__sub {
+  font-size: 16px;
+  color: #555555;
+  padding-left: 18px;
+}
+
+/* ─── AboutMe ───────────────────────────── */
+.about {
+  padding: 80px 24px;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+
+.about-block {
+  margin-bottom: 32px;
+}
+
+.about-block__title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #333333;
+  margin-bottom: 16px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #eeeeee;
+}
+
+.about-block__item {
+  display: flex;
+  gap: 16px;
+  padding: 12px 0;
+  font-size: 16px;
+  color: #747474;
+  border-bottom: 1px solid #f5f5f5;
+}
+
+.about-block__date {
+  color: #555555;
+  white-space: nowrap;
+  min-width: 100px;
+}
+
+.info-row {
+  display: flex;
+  gap: 16px;
+  padding: 8px 0;
+  font-size: 16px;
+  border-bottom: 1px solid #f5f5f5;
+}
+
+.info-row__label {
+  width: 70px;
+  color: #3a3a3a;
+}
+
+.info-row__value {
+  color: #727272;
+}
+
+/* ─── Projects ──────────────────────────── */
+.projects {
+  padding: 80px 24px;
+}
+
+.project-item {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin-bottom: 40px;
+  border: 1px solid #f0f0f0;
+}
+
+.project-desc {
+  padding: 40px;
+  background-color: #ffffff;
+}
+
+.project-number {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.project-dot {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: #f26440;
+}
+
+.project-number__text {
+  font-size: 12px;
+  color: #c7c7c7;
+}
+
+.project-title {
+  font-size: 32px;
+  font-weight: 700;
+  color: #000;
+  margin-bottom: 24px;
+}
+
+.project-info {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 32px;
+}
+
+.project-info__row {
+  display: flex;
+  gap: 8px;
+  font-size: 18px;
+  color: #555555;
+}
+
+.project-info__label {
+  min-width: 140px;
+  flex-shrink: 0;
+}
+
+.project-buttons {
+  display: flex;
+  gap: 16px;
+}
+
+.project-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 160px;
+  height: 52px;
+  background-color: #000;
+  color: #fff;
+  font-size: 18px;
+  transition: background-color 0.2s;
+}
+
+.project-btn:hover {
+  background-color: #333;
+}
+
+.project-image {
+  background-color: #e8e8e8;
+  min-height: 447px;
+}
+
+/* ─── Contact ───────────────────────────── */
+.contact {
+  padding: 80px 24px;
+}
+
+.contact-form {
+  width: 320px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-label {
+  font-size: 16px;
+  font-weight: 500;
+  color: #1e1e1e;
+}
+
+.form-input,
+.form-textarea {
+  padding: 0 12px;
+  border: 1px solid #d0d0d0;
+  border-radius: 4px;
+  font-size: 16px;
+  color: #1e1e1e;
+  outline: none;
+  width: 100%;
+}
+
+.form-input {
+  height: 40px;
+}
+
+.form-textarea {
+  height: 80px;
+  padding: 10px 12px;
+  resize: none;
+}
+
+.form-input::placeholder,
+.form-textarea::placeholder {
+  color: #b3b3b3;
+}
+
+.form-input:focus,
+.form-textarea:focus {
+  border-color: #2c2c2c;
+}
+
+.form-buttons {
+  display: flex;
+  gap: 12px;
+}
+
+.form-btn {
+  height: 40px;
+  padding: 0 20px;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.form-btn--cancel {
+  background-color: #f0f0f0;
+  color: #303030;
+}
+
+.form-btn--submit {
+  flex: 1;
+  background-color: #2c2c2c;
+  color: #f5f5f5;
+}
+
+.form-btn:hover {
+  opacity: 0.8;
+}
+
+/* ─── Footer ─────────────────────────────  */
+.footer {
+  padding: 60px 24px;
+  border-top: 1px solid #f0f0f0;
+}
+
+.footer-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 40px;
+}
+
+.footer-thanks {
+  font-size: 20px;
+  font-weight: 500;
+  color: #1e1e1e;
+}
+
+.footer-sns {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.footer-sns__item {
+  display: flex;
+  align-items: center;
+  opacity: 0.7;
+  transition: opacity 0.2s;
+}
+
+.footer-sns__item:hover {
+  opacity: 1;
+}
+
+.footer-copy {
+  font-size: 14px;
+  color: #1e1e1e;
+}
