@@ -1,9 +1,11 @@
-import { useState } from "react";
+import { NavLink } from "react-router";
 
 const Nav = () => {
-  const [active, setActive] = useState("Home");
-
-  const links = ["Home", "AboutMe", "Projects"];
+  const links = [
+    { label: "Home", hash: "#home" },
+    { label: "AboutMe", hash: "#aboutme" },
+    { label: "Projects", hash: "#projects" },
+  ];
 
   return (
     <nav className="nav">
@@ -15,15 +17,11 @@ const Nav = () => {
       </div>
 
       <ul className="nav-list">
-        {links.map((link) => (
-          <li key={link}>
-            <a
-              href={`#${link.toLowerCase()}`}
-              className={`nav-item ${active === link ? "nav-item--active" : ""}`}
-              onClick={() => setActive(link)}
-            >
-              {link}
-            </a>
+        {links.map(({ label, hash }) => (
+          <li key={label}>
+            <NavLink to={hash} className={({ isActive }) => `nav-item ${isActive ? "nav-item--active" : ""}`}>
+              {label}
+            </NavLink>
           </li>
         ))}
       </ul>

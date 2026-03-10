@@ -1,3 +1,7 @@
 import { createBrowserRouter } from "react-router";
-export const router = createBrowserRouter;
-[{ path: "/", Component: App }];
+import App from "./App";
+
+export const router = createBrowserRouter([
+  { path: "/", Component: App },
+  // { path: "/", element: <App /> },
+]);
